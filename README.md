@@ -14,8 +14,10 @@ for android (15 years old and counting), but maybe it is crap
 [Google simple language](https://github.com/gitoscc/simple) - A Google simple
 language for developing android applications
 
+[f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - A script
+to optout storage of personal data
 
-
+https://github.com/jbruchon/yt-dlp-enhanced
 
 # One man games
 
